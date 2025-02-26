@@ -5,7 +5,6 @@
   - Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputationalEconomicsVandin20242025/blob/main/jupyter/jupyterNotebooks/assignments/P1_Programming_Assignments.ipynb)
 
 ## Part 2
-P2_NumPy_Pandas
 - [Advanced Python libraries for data manipulation/visualization](https://github.com/EMbeDS-education/ComputationalEconomicsVandin20242025/blob/main/jupyter/jupyterNotebooks/P2_NumPy_Pandas.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputationalEconomicsVandin20242025/blob/main/jupyter/jupyterNotebooks/P2_NumPy_Pandas.ipynb)
 - [EDA on Titanic dataset](https://github.com/EMbeDS-education/ComputationalEconomicsVandin20242025/blob/main/jupyter/jupyterNotebooks/P3_00Titanic_EDA.ipynb)
