@@ -22,16 +22,16 @@ Use the right-sidebar to
 
 | Class|  Date   | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
-| 1 |  27/09/23  | 14:00-15:30  | Introduction to course <br> Introduction to programming 1  |      Sede centrale, Aula 10 |
-| 2 |  02/10/23  | 16:00-17:30  | Introduction to programming 2   |  Sede centrale, Aula 10 |
-| 3 |  04/10/23  | 14:00-15:30  | Introduction to programming 3 <br> Application to economic ABM  | Sede centrale, Aula 10 |
-| 4 |  11/10/23  | 14:00-15:30  | Numpy   |  Palazzo Toscanelli, Aula 1 |
-| 5 |  18/10/23  | 14:00-15:30  | Pandas 1 <br> Application to Financial data and COVID-19 |  Sede centrale, Aula 10 |
-| 6 |  25/10/23  | 14:00-15:30  | Pandas 2 <br> Application to Financial data and COVID-19  |  Sede centrale, Aula 10 |
-| 7 |  09/11/23  | 14:00-15:30  | Exploratory data analysis  |  ~~Sede centrale, Aula 10~~<br/>Palazzo Toscanelli, Aula 1 |
-| 8 | 16/11/23  | 14:00-15:30  | Unsupervised learning  |  Sede centrale, Aula magna storica |
-| 9 |  22/11/23  | 14:00-15:30  | Supervised learning  |  Sede centrale, Aula 10 |
-| 10 |  29/11/23  | 14:00-16:15  | Supervised learning 2<br> Course closing  |  Sede centrale, Aula 10 |
+| 1 |  27/02/25  | 14:30-16:00  | Introduction to course <br> Introduction to programming 1  |      Sede centrale, Aula 10 |
+| 2 |  06/03/25  | 14:30-16:00  | Introduction to programming 2   |  Sede centrale, Aula 10 |
+| 3 |  12/03/25  | 16:00-17:30  | Introduction to programming 3 <br> Application to economic ABM  | Sede centrale, Aula 10 |
+| 4 |  13/03/25  | 14:30-16:00  | Numpy   |  Palazzo Toscanelli, Aula 1 |
+| 5 |  18/03/25  | 15:00-16:30  | Pandas 1 <br> Application to Financial data and COVID-19 |  Sede centrale, Aula 10 |
+| 6 |  20/03/25  | 14:30-16:00  | Pandas 2 <br> Application to Financial data and COVID-19  |  Sede centrale, Aula 10 |
+| 7 |  26/03/25  | 16:00-17:30  | Exploratory data analysis  |  Palazzo Toscanelli, Aula 1 |
+| 8 | 27/03/25  | 14:30-16:00  | Unsupervised learning  |  Sede centrale, Aula magna storica |
+| 9 |  10/04/25  | 14:30-16:00  | Supervised learning  |  Sede centrale, Aula 10 |
+| 10 |  15/04/25  | 15:00-17:15  | Supervised learning 2<br> Course closing  |  Sede centrale, Aula 10 |
 > Note: we created this table using Markdown. <br/>
 > [There are also online table generators](https://www.tablesgenerator.com/markdown_tables)
 
