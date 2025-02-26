@@ -38,8 +38,8 @@ Use the right-sidebar to
 
 
 
-### Brief course description
-The course briefly introduces students to programming, and then to data processing and Machine learning in Python. It will include applications to economics and finance:
+### Brief description of my classes:
+We briefly introduce students to programming, and then to data processing and Machine learning in Python. It will include applications to economics and finance:
 - __Part 1__: We first briefly cover topics related to _good object-oriented programming_ in Python with applications to economic agent-based models of financial markets
 - __Part 2__: Then, it builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas), applied to concrete applications (Yahoo! Finance stock prices, COVID). 
 - __Part 3__: The toolset is then expanded (Scikit-Learn, Seaborn) and applied to a more complex case study about classification.
