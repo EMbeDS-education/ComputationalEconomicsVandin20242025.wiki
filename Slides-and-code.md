@@ -13,8 +13,6 @@ P2_NumPy_Pandas
   - Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputationalEconomicsVandin20242025/blob/main/jupyter/jupyterNotebooks/assignments/P2_NumPy_Assignments.ipynb)
 
 ## Part 3
-- [Project description](https://github.com/EMbeDS-education/ComputationalEconomicsVandin20242025/blob/main/jupyter/jupyterNotebooks/P3_00Project_Description.ipynb)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputationalEconomicsVandin20242025/blob/main/jupyter/jupyterNotebooks/P3_00Project_Description.ipynb)
 - [Preprocessing & Exploratory data analysis](https://github.com/EMbeDS-education/ComputationalEconomicsVandin20242025/blob/main/jupyter/jupyterNotebooks/P3_01BreastCancer_Preprocessing.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputationalEconomicsVandin20242025/blob/main/jupyter/jupyterNotebooks/P3_01BreastCancer_Preprocessing.ipynb)
 - [Unsupervised learning](https://github.com/EMbeDS-education/ComputationalEconomicsVandin20242025/blob/main/jupyter/jupyterNotebooks/P3_02BreastCancer_Unsupervised.ipynb)
