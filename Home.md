@@ -31,7 +31,7 @@ Use the right-sidebar to
 | 7 |  26/03/25  | 16:00-17:30  | Exploratory data analysis  |  Sede centrale, Aula 10 |
 | 8 | 27/03/25  | 14:30-16:00  | Unsupervised learning  |  Sede centrale, Aula 10 |
 | 9 |  10/04/25  | 14:30-16:00  | Supervised learning  |  Sede centrale, Aula 10 |
-| 10 |  15/04/25  | 15:00-17:15  | Supervised learning 2<br> Course closing  |  Sede centrale, Aula 10 |
+| 10 |  15/04/25  | 15:00-17:15  | Supervised learning 2  |  Sede centrale, Aula 10 |
 > Note: we created this table using Markdown. <br/>
 > [There are also online table generators](https://www.tablesgenerator.com/markdown_tables)
 
