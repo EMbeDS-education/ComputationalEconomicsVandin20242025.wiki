@@ -25,11 +25,11 @@ Use the right-sidebar to
 | 1 |  27/02/25  | 14:30-16:00  | Introduction to course <br> Introduction to programming 1  |      Sede centrale, Aula 10 |
 | 2 |  06/03/25  | 14:30-16:00  | Introduction to programming 2   |  Sede centrale, Aula 10 |
 | 3 |  12/03/25  | 16:00-17:30  | Introduction to programming 3 <br> Application to economic ABM  | Sede centrale, Aula 10 |
-| 4 |  13/03/25  | 14:30-16:00  | Numpy   |  Palazzo Toscanelli, Aula 1 |
+| 4 |  13/03/25  | 14:30-16:00  | Numpy   |  Sede centrale, Aula 10 |
 | 5 |  18/03/25  | 15:00-16:30  | Pandas 1 <br> Application to Financial data and COVID-19 |  Sede centrale, Aula 10 |
 | 6 |  20/03/25  | 14:30-16:00  | Pandas 2 <br> Application to Financial data and COVID-19  |  Sede centrale, Aula 10 |
-| 7 |  26/03/25  | 16:00-17:30  | Exploratory data analysis  |  Palazzo Toscanelli, Aula 1 |
-| 8 | 27/03/25  | 14:30-16:00  | Unsupervised learning  |  Sede centrale, Aula magna storica |
+| 7 |  26/03/25  | 16:00-17:30  | Exploratory data analysis  |  Sede centrale, Aula 10 |
+| 8 | 27/03/25  | 14:30-16:00  | Unsupervised learning  |  Sede centrale, Aula 10 |
 | 9 |  10/04/25  | 14:30-16:00  | Supervised learning  |  Sede centrale, Aula 10 |
 | 10 |  15/04/25  | 15:00-17:15  | Supervised learning 2<br> Course closing  |  Sede centrale, Aula 10 |
 > Note: we created this table using Markdown. <br/>
