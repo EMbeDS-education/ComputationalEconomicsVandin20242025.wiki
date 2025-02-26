@@ -21,7 +21,7 @@ Use the right-sidebar to
 [Official calendar available here](https://calendar.google.com/calendar/u/0/embed?src=t9085fnf0ff4lppr0uolp3ohg8@group.calendar.google.com&ctz=Europe/Rome)
 
 | Class|  Date   | Time  | Topic (may change according to pace of classes)   |   Location |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 | 1 |  27/09/23  | 14:00-15:30  | Introduction to course <br> Introduction to programming 1  |      Sede centrale, Aula 10 |
 | 2 |  02/10/23  | 16:00-17:30  | Introduction to programming 2   |  Sede centrale, Aula 10 |
 | 3 |  04/10/23  | 14:00-15:30  | Introduction to programming 3 <br> Application to economic ABM  | Sede centrale, Aula 10 |
