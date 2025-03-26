@@ -32,6 +32,8 @@ Use the right-sidebar to
 | 8 | 27/03/25  | 14:30-16:00  | Unsupervised learning  |  Sede centrale, Aula 10 |
 | 9 |  ~~10/04/25~~ <br/> Recorded  | ~~14:30-16:00~~  | Supervised learning  |  Sede centrale, Aula 10 |
 | 10 |  ~~15/04/25~~ <br/> Recorded  | ~~15:00-17:15~~  | Supervised learning 2  |  Sede centrale, Aula 10 |
+> We could organize one extra online session to discuss the recordings on Supervised learning
+
 > Note: we created this table using Markdown. <br/>
 > [There are also online table generators](https://www.tablesgenerator.com/markdown_tables)
 
